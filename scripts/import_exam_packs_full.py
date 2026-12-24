@@ -25,13 +25,14 @@
   images专业八级4.zip → senses_table_tem8 10.21.xlsx (+~441 图)
   images专业八级6.zip → senses_table_tem8 11.10 pack6.xlsx (+~459 图)
   images专业八级7.zip → senses_table_tem8 11.10 pack7.xlsx (+~200 图)
+  images专业八级8.zip → senses_table_tem8 11.12.xlsx (+~199 图)
 
 用法:
   python3 scripts/import_exam_packs_full.py
   python3 scripts/import_exam_packs_full.py --packs tem8_1018
   python3 scripts/import_exam_packs_full.py --packs tem8_p3
   python3 scripts/import_exam_packs_full.py --packs tem8_p4
-  python3 scripts/import_exam_packs_full.py --packs tem8_p6,tem8_p7
+  python3 scripts/import_exam_packs_full.py --packs tem8_p6,tem8_p7,tem8_p8
   node scripts/reset-with-exams.mjs
 """
 
@@ -115,6 +116,7 @@ ZIPS = [
     ("tem8_p4", _zip("images专业八级4.zip"), "专八"),
     ("tem8_p6", _zip("images专业八级6.zip"), "专八"),
     ("tem8_p7", _zip("images专业八级7.zip"), "专八"),
+    ("tem8_p8", _zip("images专业八级8.zip"), "专八"),
 ]
 
 TEM4_ZIP_LABELS = (
@@ -143,6 +145,7 @@ TEM8_ZIP_LABELS = (
     "tem8_p4",
     "tem8_p6",
     "tem8_p7",
+    "tem8_p8",
 )
 
 def _readable(path: Path) -> bool:
